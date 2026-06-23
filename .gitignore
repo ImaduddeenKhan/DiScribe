@@ -1,0 +1,62 @@
+# ═══════════════════════════════════════════════════════════════════════════════
+# DiScribe .gitignore
+# ═══════════════════════════════════════════════════════════════════════════════
+
+# ─── Dependencies ─────────────────────────────────────────────────────────────
+node_modules/
+package-lock.json
+
+# ─── Environment & Secrets ────────────────────────────────────────────────────
+.env
+.env.local
+.env.production
+.env.*.local
+credentials/
+*.pem
+*.key
+*.p12
+*.json.enc
+
+# ─── Google Cloud Service Account Keys ────────────────────────────────────────
+# NEVER commit service account keys
+*-service-account*.json
+google-drive-key.json
+
+# ─── Runtime Data & Transcripts ───────────────────────────────────────────────
+transcripts/
+output/
+logs/
+*.log
+
+# ─── Fleet Configuration (contains tokens via env var references) ─────────────
+instances.json
+
+# ─── OS Files ─────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+Desktop.ini
+ehthumbs.db
+
+# ─── IDE / Editor ─────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+
+# ─── Build & Coverage ────────────────────────────────────────────────────────
+dist/
+build/
+coverage/
+.nyc_output/
+
+# ─── Misc ─────────────────────────────────────────────────────────────────────
+*.tgz
+*.tar.gz
+*.zip
+
+# ─── LinkedIn / Marketing (not part of source) ───────────────────────────────
+linkedin_posts.md

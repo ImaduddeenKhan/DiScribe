@@ -1,0 +1,26 @@
+[
+  {
+    "agentId": "MAIN_BOT",
+    "tokenEnvVar": "MAIN_BOT_TOKEN",
+    "targetChannel": "General Voice",
+    "label": "General Voice Transcriber",
+    "guildFilter": "My Server Name",
+    "behavior": "static"
+  },
+  {
+    "agentId": "ROOM2_BOT",
+    "tokenEnvVar": "ROOM2_BOT_TOKEN",
+    "targetChannel": "Meeting Room 2",
+    "label": "Meeting Room 2 Transcriber",
+    "guildFilter": "My Server Name",
+    "behavior": "static"
+  },
+  {
+    "agentId": "ROAMER",
+    "tokenEnvVar": "ROAMER_TOKEN",
+    "targetChannel": null,
+    "label": "Roaming Transcriber",
+    "behavior": "roaming",
+    "excludedChannels": ["AFK", "Music", "General Voice", "Meeting Room 2"]
+  }
+]
